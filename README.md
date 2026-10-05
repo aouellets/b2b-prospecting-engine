@@ -1,16 +1,17 @@
 # B2B Prospecting Engine
 
-**For SDRs and founders: build a targeted pipeline from ICP to booked meeting - tool-agnostic, with an Apollo.io playbook.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For SDRs and founders: build a targeted pipeline from ICP to booked meeting - tool-agnostic, with an Apollo.io playbook.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-b2b-prospecting-engine).
 
 The top-of-funnel prospecting system that feeds an outbound motion - everything before the deal that the Outbound Sales Engine pack picks up. Define a targetable ICP and buying-committee personas, turn them into a clean, tiered, suppression-checked prospect list, enrich and verify contact data so you don't bounce, track buying signals and trigger events to prioritize by timing, design a multi-channel cadence, and protect cold-email deliverability with proper sending domains and SPF/DKIM/DMARC. Then a funnel-metrics skill backsolves the weekly activity your quota actually requires. The methodology is tool-agnostic; a final Apollo.io skill maps every step to concrete Apollo filters, lists, credits, and sequences so you can execute it in the tool most teams already use.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/b2b-prospecting-engine](https://skillme.dev/pack/b2b-prospecting-engine) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/b2b-prospecting-engine?utm_source=github&utm_medium=readme&utm_campaign=pack-b2b-prospecting-engine) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add icp-persona-builder prospect-list-builder lead-enrichment buying-signal-tracker outreach-sequence-designer cold-email-deliverability prospecting-metrics apollo-prospecting cold-email-craft --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/b2b-prospecting-engine`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -27,4 +28,4 @@ The top-of-funnel prospecting system that feeds an outbound motion - everything 
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-b2b-prospecting-engine).
